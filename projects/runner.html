@@ -2,10 +2,10 @@
 
 <html>
     <head>
-        <title>Very Small Html Runner</title>
+        <title>7-f | Very Small Html Runner</title>
     </head>
     <body>
-    <h2>7-f | A Very Small HTML Runner</h2>
+    <h2>A Very Small HTML Runner</h2>
     <textarea id="c" placeholder="Put your code here..."></textarea>
     <button onclick="onRun()">Open Code</button>
     <br>
@@ -30,15 +30,13 @@
             }
         }
 
-        function runFile() {
+        async function runFile() {
             const uel = document.getElementById("f");
             var u;
-            uel.addEventListener("change" async () => {
-                const file=uel.files[0];
-                if (file) {
-                    u = await file.text();
-                  }
-            });
+            const file=uel.files[0];
+            if (file) {
+                u = await file.text();
+            }
             const t = window.open('about:blank', '_blank');
             if (t) {
                t.document.open();
